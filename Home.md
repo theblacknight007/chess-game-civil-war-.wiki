@@ -49,3 +49,21 @@ ion**:
 
 ![envato-labs-ai-da34a362-1d55-4d89-ac81-ebd1c4c88518](https://github.com/user-attachments/assets/ede70559-3898-4927-91a3-31111aa90bf2)
  -Factions can establish their own banks, which can be targeted during "raid" or "mop-up" phases, allowing successful attackers to steal cryptocurrency.
+
+![final BOOK 1](https://github.com/user-attachments/assets/2ef8b402-5983-4bcb-9698-ba4b86b1be9c)
+Ties to the Buffalostar Universe and is based from: the science fiction book novel series The Legend of Buffalostar written by: Wendell Maurice King & Christopher C. Miller.  
+The on-line chess game who is created by Blacknight Effects, enriches the Buffalostar world building narrative, serving as both a standalone experience and an extension of the universe’s lore. It invites players to explore the complexities of the Inter Galactic Civil War through strategic gameplay.
+
+
+
+footnote 
+For footnotes or references, you can cite the development context and connection to the Buffalostar universe:
+
+This concept is part of the Buffalostar project, an expansive multimedia universe exploring futuristic conflicts, advanced civilizations, and intergalactic warfare. For more information, see the Buffalostar official development logs.
+
+
+
+
+
+
+
