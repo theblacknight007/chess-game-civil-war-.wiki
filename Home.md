@@ -33,8 +33,6 @@ ion**:
 
 ### **Tokens and Economy**
 - **Cryptocurrency Integration 
-![envato-labs-ai-72e7ca43-354d-48eb-bdb4-38481bc92abd](https://github.com/user-attachments/assets/35c814f6-7c40-4af5-9708-ca2eb1a9830a)
-ion**:
   - A real game cryptocurrency token will be created as part of the Power of Freedom Coin System by B.A.N.D. (Black Arts National Diaspora).
   - Players can earn, trade, or stake tokens through gameplay.
   - Three distinct tokens are planned for different regions or areas of space:  
