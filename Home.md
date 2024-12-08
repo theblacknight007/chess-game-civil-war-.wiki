@@ -31,7 +31,9 @@ _****From the book novel series of The Legend of Buffalostar comes The Inter Gal
   - Implement animations and sound effects for a polished experience.
 
 ### **Tokens and Economy**
-- **Cryptocurrency Integration**:
+- **Cryptocurrency Integrat
+![envato-labs-ai-72e7ca43-354d-48eb-bdb4-38481bc92abd](https://github.com/user-attachments/assets/35c814f6-7c40-4af5-9708-ca2eb1a9830a)
+ion**:
   - A real game cryptocurrency token will be created as part of the Power of Freedom Coin System by B.A.N.D. (Black Arts National Diaspora).
   - Players can earn, trade, or stake tokens through gameplay.
   - Three distinct tokens are planned for different regions or areas of space:  
@@ -41,4 +43,8 @@ _****From the book novel series of The Legend of Buffalostar comes The Inter Gal
 
 - **Bank Mechanics**:
   - Neutral Intergalactic Banks serve as secure locations for holding tokens.
-  - Factions can establish their own banks, which can be targeted during "raid" or "mop-up" phases, allowing successful attackers to steal cryptocurrency.
+  - Factions can estab
+![envato-labs-ai-31606d72-41d4-4e8b-97bd-3261348194c1](https://github.com/user-attachments/assets/8bb86d16-3766-4925-bf94-ff80504d08ef)
+
+![envato-labs-ai-da34a362-1d55-4d89-ac81-ebd1c4c88518](https://github.com/user-attachments/assets/ede70559-3898-4927-91a3-31111aa90bf2)
+lish their own banks, which can be targeted during "raid" or "mop-up" phases, allowing successful attackers to steal cryptocurrency.
