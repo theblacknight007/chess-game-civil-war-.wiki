@@ -42,8 +42,3 @@ _****From the book novel series of The Legend of Buffalostar comes The Inter Gal
 - **Bank Mechanics**:
   - Neutral Intergalactic Banks serve as secure locations for holding tokens.
   - Factions can establish their own banks, which can be targeted during "raid" or "mop-up" phases, allowing successful attackers to steal cryptocurrency.
-
-### **Expansion Ideas**
-- The chess game ties into the broader *Buffalostar* universe, providing a rich narrative backdrop and engaging gameplay. 
-
-This innovative blend of traditional chess mechanics, futuristic theming, and cryptocurrency integration aims to create a unique and immersive experience.# 
