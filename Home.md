@@ -1,5 +1,5 @@
 Welcome to the chess-game-civil-war- wiki!
-Here’s a summary of the Civil War Chess Game concept based on our past chats:
+_****From the book novel series of The Legend of Buffalostar comes The Inter Galactic Civil War Chess Game** **_
 
 ### **Theme and Narrative**
 - **Setting**: The game is set during "The Inter Galactic Civil War," a galaxy-wide conflict involving multiple alien civilizations and factions vying for control of the Nexus Crystal, a powerful relic.
