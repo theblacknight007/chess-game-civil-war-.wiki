@@ -46,6 +46,12 @@ The *Great Galactic Civil War Chess Game* is an innovative, multi-genre experien
    - Fleet capabilities directly influence outcomes in Space Combat Mode and Chess Mode.
 
 **Cryptocurrency and Economy Integration**  
+
+
+![A detailed design of the Galactic Freedom Token (GFT), a futuristic cryptocurrency symbolizing liberty and exploration  The coin features a holographi](https://github.com/user-attachments/assets/c43adb33-9ea3-4496-9a14-c236116e2202)
+![A detailed design of the Interstellar Coin (ISC), a futuristic cryptocurrency used across neutral and contested territories  The coin features a sleek](https://github.com/user-attachments/assets/9cc0c7db-8da1-4ad4-8bf8-e22dee06c063)
+![- A detailed design of the Star Nexus Token (SNX), a futuristic cryptocurrency inspired by intergalactic conflict and unity  The coin features a glowing](https://github.com/user-attachments/assets/dde9454d-710d-46cc-8586-4ba6c4f71a26)
+
 - **Tokens**: The game incorporates three cryptocurrencies:
   1. **Star Nexus Token (SNX)** – Represents control of the Nexus Crystal.
   2. **Galactic Freedom Token (GFT)** – Linked to the *Power of Freedom* Coin System.
@@ -80,6 +86,11 @@ This version includes **World and Fleet Building Modes**, ensuring the game deli
 9. ****Audio-Visual Experience***:
    - **Sound Effects**: Futuristic sounds for movements, attacks, and abilities.
  
+![A cinematic sci-fi scene showing a chess battle on a glowing, neon-blue and silver chessboard embedded into the surface of an alien planet  Two comman](https://github.com/user-attachments/assets/ae45f819-7eac-4737-969a-42a14ade6375)
+
+![DALL·E 2024-11-22 22 11 36 - A high-energy sci-fi first-person shooter perspective of a dramatic alien battlefield The player’s weapon, a futuristic plasma rifle glowing with neo](https://github.com/user-attachments/assets/d13e3bf7-700e-4d9e-b267-e16e5d50c9d5)
+
+![A dynamic sci-fi battle scene featuring the Star Confederation’s Fleet Admiral and the Grulnok Dominion’s Battle Rams  On one side, the Fleet Admiral,](https://github.com/user-attachments/assets/dd24b329-05ec-4145-a137-6c63703d1f2e)
 
   
 ![envato-labs-ai-31606d72-41d4-4e8b-97bd-3261348194c1](https://github.com/user-attachments/assets/8bb86d16-3766-4925-bf94-ff80504d08ef)
