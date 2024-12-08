@@ -40,14 +40,16 @@ ion**:
     2. **Galactic Freedom Token (GFT)**  
     3. **Interstellar Coin (ISC)**  
 
-- **Bank Mechanics**:
-  - Neutral Intergalactic Banks serve as secure locations for holding tokens.
+
   
 ![envato-labs-ai-31606d72-41d4-4e8b-97bd-3261348194c1](https://github.com/user-attachments/assets/8bb86d16-3766-4925-bf94-ff80504d08ef)
 
 ![envato-labs-ai-da34a362-1d55-4d89-ac81-ebd1c4c88518](https://github.com/user-attachments/assets/ede70559-3898-4927-91a3-31111aa90bf2)
- -Factions can establish their own banks, which can be targeted during "raid" or "mop-up" phases, allowing successful attackers to steal cryptocurrency.
-
+  
+**Bank Mechanics**:
+  - Neutral Intergalactic Banks serve as secure locations for holding tokens.
+  -Factions can establish their own banks, which can be targeted during "raid" or "mop-up" phases, allowing successful attackers to steal cryptocurrency.
+ 
 ![final BOOK 1](https://github.com/user-attachments/assets/2ef8b402-5983-4bcb-9698-ba4b86b1be9c)
 Ties to the Buffalostar Universe and is based from: the science fiction book novel series The Legend of Buffalostar written by: Wendell Maurice King & Christopher C. Miller.  
 The on-line chess game who is created by Blacknight Effects, enriches the Buffalostar world building narrative, serving as both a standalone experience and an extension of the universe’s lore. It invites players to explore the complexities of the Inter Galactic Civil War through strategic gameplay.
