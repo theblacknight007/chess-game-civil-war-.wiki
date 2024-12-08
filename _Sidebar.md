@@ -13,5 +13,13 @@
 ![____lFkLDiRmdE4V__modelName_modelVersion__dreamlike-art](https://github.com/user-attachments/assets/c01f0179-0759-4897-952f-2759546ba174)
 ![3-vortarian-technocracytexture-mappingfor-the-vortarian-technocracy-use-a-texture-that-embodie (1)](https://github.com/user-attachments/assets/0fb39c71-43ff-4fb2-b735-f220de715dee)
 ![____YklvKBiLp2Bj__modelName_modelVersion__dreamlike-art](https://github.com/user-attachments/assets/54faad78-916c-44bf-bb86-b2fc48675996)
+![-face-mappingthe-characters-face-should-exude-a-sense-of-wisdom-and-serenity-reflecting-their-my](https://github.com/user-attachments/assets/f015e993-903c-429f-b8ea-07851d4c063d)
+![4-xylian-enclaveuniform-designthe-xylian-enclave-military-uniform-should-reflect-their-harmonio (6)](https://github.com/user-attachments/assets/b35a57b6-2a81-4355-9620-a29634cbbf9a)
+![2-grulnok-dominionuniform-designthe-grulnok-dominion-military-uniform-should-convey-strength-an (4)](https://github.com/user-attachments/assets/0c30be85-8eff-4727-800b-b113dc34fb95)
+![magine_a_towering_Grulnok_warrior_adorned_in_men__120211276__hek93Oo2suJL__modelName_modelVersion__dreamlike-art](https://github.com/user-attachments/assets/dba44d2d-6e7f-4da2-8e50-cc23f8900091)
+![_Star_Forces_Appearance_Imagine_a_group_of_Star___360508615__rQAyvixm6bWP__sd_neurogen-1-0__dreamlike-art](https://github.com/user-attachments/assets/464d7395-4ec1-40ee-b826-c7b1dbc9681e)
 
 ![zelnar-collective-queen-envision-a-starship-embodying-the-queen-piece-for-the-zelnar-collective](https://github.com/user-attachments/assets/20c1cede-f191-4d04-836b-7f3232726db2)
+![2-grulnok-dominion-------design-a-bold-and-fierce-logo-for-the-grulnok-dominion-that-reflects-the (1)](https://github.com/user-attachments/assets/b7fa38ae-efe7-4957-95bc-c99a3e0a124e)
+![the-united-star-collective-military-uniform-should-convey-a-sense-of-cooperation-and-technological-a (4)](https://github.com/user-attachments/assets/e83c2746-de37-4d5b-83c5-7db9dc004cc8)
+
